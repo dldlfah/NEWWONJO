@@ -1,15 +1,21 @@
 # NEWWONJO
 
-원조비사 리메이크의 통합 기획서와 인물 자료를 관리합니다. 2026년 12월 18일 개정본입니다.
+원조비사 리메이크의 통합 기획서와 인물 자료를 관리합니다. 2026년 12월 19일 개정본입니다.
 
 ## 기획 자료
 
 | 자료 | 내용 |
 | --- | --- |
-| [기획서 바로 읽기](docs/planning/README.md) | 21개 절의 본문과 표 |
-| [통합 기획서 PDF](docs/planning/원조비사_리메이크_통합기획_v2.pdf) | 21쪽 열람본 |
-| [통합 기획서 Word](docs/planning/원조비사_리메이크_통합기획_v2.docx) | 편집용 원문 |
+| [기획서 바로 읽기](docs/planning/README.md) | 26개 절의 본문과 표 |
+| [통합 기획서 PDF](docs/planning/원조비사_리메이크_통합기획_v3.pdf) | 26쪽 열람본 |
+| [통합 기획서 Word](docs/planning/원조비사_리메이크_통합기획_v3.docx) | 편집용 원문 |
 | [전체 인물표 Excel](docs/planning/원조비사_전체인물_5능력치_확정표_v1.xlsx) | 5능력치, 국가별 배치, 인물별 특성과 배정 근거 |
+
+## v3에서 달라진 전쟁 준비
+
+- [군단 편성](docs/planning/README.md#sec09)에서 주장과 부장 최대 두 명, 병종 하나와 병력을 지정합니다. 양측이 각 10군단까지 지휘합니다.
+- [징병과 군수품 지급](docs/planning/README.md#sec22)을 분리했습니다. [원작 산지](docs/planning/README.md#sec23)와 [현지·외지 조달 조건](docs/planning/README.md#sec24)에 따라 다음 원정에 동원할 수 있는 병력이 달라집니다.
+- [개전 판정](docs/planning/README.md#sec14)은 양측에 동일하게 적용합니다. [기본 8종](docs/planning/README.md#sec25)과 [이벤트 10종](docs/planning/README.md#sec26)의 특산품 소모와 고유 효과는 시험용 수치입니다.
 
 ## 검토할 때
 
@@ -19,4 +25,4 @@
 
 인물표의 ‘인물 원장’에서 특성을 관리합니다. 장수 후보 391명과 가배정 10명, 비장수 3명을 구분하며 시나리오별 478개 배치는 인물 ID로 연결됩니다. 오르도 전용 88개 배치 행은 별도로 관리합니다.
 
-일부 출처는 리얼원조 저장소에 대한 읽기 권한이 필요합니다.
+[이전 v2 기획서](https://github.com/dldlfah/NEWWONJO/tree/cc32302cbba2cecb52cde3d698b6089adce8e1f9/docs/planning)는 변경 이력에서 볼 수 있습니다. 일부 출처는 리얼원조 저장소에 대한 읽기 권한이 필요합니다.
