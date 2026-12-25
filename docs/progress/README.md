@@ -1,5 +1,7 @@
 # 시나리오 1 제작 상황표
 
+**작업 전 [최신 통합기획서](../planning/README.md)를 반드시 확인한다.** 아래는 v4 기준의 기록이다. v4.1의 군단당 2,000명 상한, 부상병 통합과 월별 회복은 [새 검증 기준](../planning/README.md#sec08)에 따라 별도로 확인해야 한다.
+
 **제1장 첫 검증 통과 · 제2장 통합 전장 제작 중**  
 [기획 v4 기준본](https://github.com/dldlfah/NEWWONJO/blob/fc6255b7f844ca0d28e80c272aec496ae165d850/docs/planning/README.md#sec08) · Godot 4.7.2 · 1184년 3~4월 몽골 플레이 기록
 
