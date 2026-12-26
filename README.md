@@ -8,6 +8,8 @@
 
 [제작 상황표](docs/progress/README.md) · [v4.1 편성 상한과 공통 부상병 검증 화면 9장](docs/progress/v4.1/README.md) · [제2장 보급로와 군단 지휘 화면 6장](docs/progress/chapter2/README.md)
 
+[제2장 공성·매복·수송대 검증 화면 7장과 난이도별 결과](docs/progress/siege/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
