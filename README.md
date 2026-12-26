@@ -6,7 +6,7 @@
 
 ## 시나리오 1 제작
 
-[제작 상황표와 실제 플레이 화면 15장](docs/progress/README.md) · v4 기준 플레이 기록이며 v4.1 변경 사항은 추가 검증 대상입니다.
+[제작 상황표](docs/progress/README.md) · [v4.1 편성 상한과 공통 부상병 검증 화면 9장](docs/progress/v4.1/README.md) · 제2장 통합 전장 제작 중
 
 ## 기획 자료
 
