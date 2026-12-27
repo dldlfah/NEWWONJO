@@ -10,6 +10,8 @@
 
 [제2장 공성·매복·수송대 검증 화면 7장과 난이도별 결과](docs/progress/siege/README.md)
 
+[제2장 전후 정산·포로 등용·본영 요격 화면 7장](docs/progress/aftermath/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
