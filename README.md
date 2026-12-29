@@ -12,6 +12,8 @@
 
 [제2장 전후 정산·포로 등용·본영 요격 화면 7장](docs/progress/aftermath/README.md)
 
+[제3장 인재 발탁·녹봉 정산·군단 배치 화면 6장](docs/progress/people/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
