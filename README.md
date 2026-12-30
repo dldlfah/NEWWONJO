@@ -20,6 +20,8 @@
 
 [제4장 영지 창고·수비군·공납 검증 화면 10장](docs/progress/logistics/README.md)
 
+[제4장 포로 명부·수렵기병·케식과 적군 재고 검증 화면 10장](docs/progress/special/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
