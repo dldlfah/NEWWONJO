@@ -18,6 +18,8 @@
 
 [제4장 초원 14개 영지와 네 시작 세력 검증 화면 8장](docs/progress/steppe/README.md)
 
+[제4장 영지 창고·수비군·공납 검증 화면 10장](docs/progress/logistics/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
