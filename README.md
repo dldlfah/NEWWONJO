@@ -16,6 +16,8 @@
 
 [제3장 태수와 월 예산·부장 특성 검증 화면 8장](docs/progress/governance/README.md)
 
+[제4장 초원 14개 영지와 네 시작 세력 검증 화면 8장](docs/progress/steppe/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
