@@ -24,6 +24,8 @@
 
 [제4장 교역·수송 AI와 네 세력 60개월 비교 화면 12장](docs/progress/commerce/README.md)
 
+[제5장 외교 사절·공물·동맹·정전 실행 화면 9장](docs/progress/treaties/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
