@@ -22,6 +22,8 @@
 
 [제4장 포로 명부·수렵기병·케식과 적군 재고 검증 화면 10장](docs/progress/special/README.md)
 
+[제4장 교역·수송 AI와 네 세력 60개월 비교 화면 12장](docs/progress/commerce/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
