@@ -14,6 +14,8 @@
 
 [제3장 인재 발탁·녹봉 정산·군단 배치 화면 6장](docs/progress/people/README.md)
 
+[제3장 태수와 월 예산·부장 특성 검증 화면 8장](docs/progress/governance/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
