@@ -28,6 +28,8 @@
 
 [제5장 후궁 방문과 가족 안부·선물·재회 화면 9장](docs/progress/court/README.md)
 
+[제5장 오르도 개편과 보르테의 두 가지 반응 · 실행 화면 9장](docs/progress/ordo/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
