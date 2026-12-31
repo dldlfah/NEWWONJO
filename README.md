@@ -26,6 +26,8 @@
 
 [제5장 외교 사절·공물·동맹·정전 실행 화면 9장](docs/progress/treaties/README.md)
 
+[제5장 후궁 방문과 가족 안부·선물·재회 화면 9장](docs/progress/court/README.md)
+
 ## 기획 자료
 
 | 자료 | 내용 |
